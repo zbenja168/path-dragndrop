@@ -21,6 +21,11 @@ window.AT_SITE = {
    "label": "Picture QBank",
    "url": "https://zbenja168.github.io/path-picqbank/",
    "current": false
+  },
+  {
+   "label": "Brick Buzz",
+   "url": "https://zbenja168.github.io/BuzzCards/?c=path",
+   "current": false
   }
  ],
  "home": "path_index.html"

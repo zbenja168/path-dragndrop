@@ -32,7 +32,7 @@ BRICK = {
         },
         {
             "slug": "chronic_cells",
-            "images": {"Neutrophil": "pic_img/impic-099.jpg"},
+            "images": {"Neutrophil": "pic_img/impic-099.jpg", "Fibroblast": "pic_img/fig-path-37-16.jpg"},
             "title": "Cells of Chronic Inflammation",
             "subtitle": "Match each cell to its identity, main role, and signature feature",
             "categories": ["Identity", "Main Role", "Signature Feature"],
@@ -94,6 +94,7 @@ BRICK = {
         },
         {
             "slug": "chronic_lesions",
+            "images": {"Granuloma": "pic_img/fig-path-41-16.jpg", "Hepatic fibrosis": "pic_img/fig-path-09-13.jpg"},
             "title": "Lesions of Chronic Inflammation",
             "subtitle": "Match each lesion to what it is, its classic cause, and its key consequence",
             "categories": ["What It Is", "Classic Cause", "Key Consequence"],

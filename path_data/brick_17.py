@@ -72,7 +72,7 @@ BRICK = {
         },
         {
             "slug": "granulomatous_diseases",
-            "images": {"Sarcoidosis": "pic_img/blpic-049.jpg", "Granulomatosis with polyangiitis": "pic_img/capic-131.jpg"},
+            "images": {"Sarcoidosis": "pic_img/blpic-049.jpg", "Granulomatosis with polyangiitis": "pic_img/capic-131.jpg", "Foreign body granuloma": "pic_img/fig-path-41-06.jpg", "Infectious granuloma": "pic_img/fig-path-41-05.jpg"},
             "title": "Causes of Granulomatous Inflammation",
             "subtitle": "Match each granulomatous disease to its etiology, granuloma type, and hallmark finding",
             "categories": ["Etiology", "Granuloma Type", "Hallmark Finding"],
@@ -101,6 +101,7 @@ BRICK = {
         },
         {
             "slug": "classic_findings_buzzwords",
+            "images": {"Asteroid body": "pic_img/fig-path-41-16-b.jpg"},
             "title": "Classic Findings and Buzzwords",
             "subtitle": "Match each histologic buzzword to its associated condition, description, and clinical significance",
             "categories": ["Associated Condition", "Description", "Clinical Significance"],

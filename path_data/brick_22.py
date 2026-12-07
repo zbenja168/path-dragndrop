@@ -32,7 +32,7 @@ BRICK = {
         },
         {
             "slug": "liver_donor_pathology",
-            "images": {"Steatosis": "pic_img/gipic-118.jpg"},
+            "images": {"Steatosis": "pic_img/gipic-118.jpg", "Portal inflammation": "pic_img/fig-path-22-04.jpg", "Fibrosis": "pic_img/fig-path-22-05.jpg", "Necrosis": "pic_img/fig-path-22-06.jpg"},
             "title": "Donor Liver Frozen-Section Findings",
             "subtitle": "Match each donor-liver pathology to its appearance, site affected, and transplant implication",
             "categories": ["Definition / Appearance", "Site or Cell Affected", "Transplant Implication"],
@@ -61,6 +61,7 @@ BRICK = {
         },
         {
             "slug": "kidney_donor_pathology",
+            "images": {"Interstitial fibrosis and inflammation": "pic_img/fig-path-22-07.jpg", "Arterial sclerosis": "pic_img/fig-path-22-08.jpg", "Arteriolar hyalinization": "pic_img/fig-path-22-09.jpg", "Global glomerulosclerosis": "pic_img/fig-path-22-10.jpg"},
             "title": "Donor Kidney Frozen-Section Findings",
             "subtitle": "Match each donor-kidney pathology to the structure affected, histologic change, and a key detail",
             "categories": ["Structure Affected", "Histologic Change", "Grading / Key Detail"],

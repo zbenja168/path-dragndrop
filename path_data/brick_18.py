@@ -37,6 +37,7 @@ BRICK = {
         },
         {
             "slug": "histologic_patterns",
+            "images": {"Suppurative inflammation": "pic_img/fig-path-41-01-b.jpg", "Granulomatous inflammation": "pic_img/fig-path-41-16.jpg", "Cytopathic-cytoproliferative": "pic_img/fig-path-41-08.jpg"},
             "title": "Histologic Patterns of Reaction",
             "subtitle": "Match each tissue reaction to its defining feature, pathogen type, and example",
             "categories": ["Defining Feature", "Associated Pathogen Type", "Classic Example"],

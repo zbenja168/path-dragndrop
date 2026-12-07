@@ -42,6 +42,7 @@ BRICK = {
         },
         {
             "slug": "inherited_predisposition_syndromes",
+            "images": {"Familial adenomatous polyposis": "pic_img/fig-path-29-04.jpg", "Neurofibromatosis type 1": "pic_img/fig-path-29-05.jpg"},
             "title": "Inherited Tumor Predisposition Syndromes",
             "subtitle": "Match each syndrome to its mutated gene, associated neoplasm, and key feature",
             "categories": ["Mutated Gene", "Associated Neoplasm", "Key Feature"],
@@ -75,6 +76,7 @@ BRICK = {
         },
         {
             "slug": "cancer_frequency_and_mortality",
+            "images": {"Cervical cancer": "pic_img/fig-path-34-12.jpg"},
             "title": "Cancer Frequency, Mortality, and Prognosis",
             "subtitle": "Match each cancer to its ranking, a key statistic, and its prognosis or reason",
             "categories": ["Frequency / Mortality Ranking", "Key Statistic", "Prognosis or Reason"],
@@ -113,6 +115,7 @@ BRICK = {
         },
         {
             "slug": "screening_common_cancers",
+            "images": {"Cervical cancer": "pic_img/fig-path-34-12.jpg"},
             "title": "Screening for Common Cancers",
             "subtitle": "Match each cancer to its screening test, starting age, and target lesion or cause",
             "categories": ["Screening Test", "Starting Age", "Detects / Key Detail"],

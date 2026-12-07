@@ -80,6 +80,7 @@ BRICK = {
         },
         {
             "slug": "cellular_changes",
+            "images": {"Metaplasia": "pic_img/fig-path-03-21.jpg", "Dysplasia": "pic_img/fig-path-34-17.jpg", "Anaplasia": "pic_img/fig-path-26-04.jpg", "Carcinoma in situ": "pic_img/fig-path-33-04.jpg"},
             "title": "Cellular Changes on the Path to Cancer",
             "subtitle": "Match each cellular change to its definition, nature, and classic example",
             "categories": ["Definition", "Nature", "Classic Example"],

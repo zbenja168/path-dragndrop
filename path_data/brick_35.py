@@ -37,6 +37,7 @@ BRICK = {
         },
         {
             "slug": "histologic_grading",
+            "images": {"Grade 1 (low)": "pic_img/fig-path-02-02.jpg", "Grade 2 (intermediate)": "pic_img/fig-path-02-02-b.jpg", "Grade 3-4 (high)": "pic_img/fig-path-02-02-c.jpg", "Anaplasia": "pic_img/fig-path-26-04.jpg"},
             "title": "Histologic Grading of Tumors",
             "subtitle": "Match each grade or feature to its degree of differentiation, cellular appearance, and behavior",
             "categories": ["Degree of Differentiation", "Cellular Features", "Clinical Behavior"],

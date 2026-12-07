@@ -32,7 +32,7 @@ BRICK = {
         },
         {
             "slug": "histologic_stains",
-            "images": {"Masson's trichrome": "pic_img/papic-165.jpg"},
+            "images": {"Masson's trichrome": "pic_img/papic-165.jpg", "Hematoxylin and eosin (H&E)": "pic_img/fig-path-05-07.jpg", "Giemsa": "pic_img/fig-path-37-10.jpg", "Periodic acid-Schiff (PAS)": "pic_img/fig-path-37-11.jpg", "Prussian blue": "pic_img/fig-path-37-14.jpg"},
             "title": "Histologic Stains",
             "subtitle": "Match each stain to what it highlights and how the result looks or is used",
             "categories": ["Highlights", "Result / classic use"],
@@ -65,6 +65,7 @@ BRICK = {
         },
         {
             "slug": "ecm_fibers",
+            "images": {"Type I collagen": "pic_img/fig-path-37-20.jpg", "Type III collagen (reticulin)": "pic_img/fig-path-37-19.jpg", "Elastic fibers": "pic_img/fig-path-37-18.jpg"},
             "title": "Extracellular Matrix Fibers",
             "subtitle": "Match each fiber type to its locations, function and key fact",
             "categories": ["Key locations", "Main function", "Key fact"],
@@ -98,6 +99,7 @@ BRICK = {
         },
         {
             "slug": "connective_tissue_proper",
+            "images": {"Dense regular": "pic_img/fig-path-37-20.jpg", "Loose (areolar)": "pic_img/fig-path-37-21.jpg", "Reticular": "pic_img/fig-path-37-22.jpg"},
             "title": "Types of Connective Tissue Proper",
             "subtitle": "Match each type of connective tissue proper to its arrangement, role and locations",
             "categories": ["Fibers and arrangement", "Mechanical role", "Example locations"],

@@ -60,7 +60,7 @@ BRICK = {
         },
         {
             "slug": "cancer_associations",
-            "images": {"Acanthosis nigricans": "pic_img/bopic-059.jpg"},
+            "images": {"Acanthosis nigricans": "pic_img/bopic-059.jpg", "Sign of Leser-Trelat": "pic_img/fig-path-32-05.jpg", "Hypertrophic osteoarthropathy": "pic_img/fig-path-32-06.jpg"},
             "title": "Signature Cancer Associations",
             "subtitle": "Match each paraneoplastic syndrome to its most commonly associated cancer and hallmark clinical clue",
             "categories": ["Most Associated Cancer", "Hallmark Clue"],

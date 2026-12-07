@@ -75,6 +75,7 @@ BRICK = {
         },
         {
             "slug": "histologic_patterns",
+            "images": {"Suppurative Inflammation": "pic_img/fig-path-41-01-b.jpg", "Granulomatous Inflammation": "pic_img/fig-path-41-16.jpg", "Mononuclear (Lymphocytic)": "pic_img/fig-path-41-04.jpg", "Cytopathic-Cytoproliferative": "pic_img/fig-path-41-08.jpg"},
             "title": "Histologic Patterns of Reaction",
             "subtitle": "Match each tissue reaction to its dominant feature and a classic cause",
             "categories": ["Dominant Feature", "Classic Cause", "Key Detail"],

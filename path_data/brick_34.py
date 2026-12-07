@@ -43,7 +43,7 @@ BRICK = {
         },
         {
             "slug": "histologic_hallmarks",
-            "images": {"Classic Hodgkin lymphoma": "pic_img/papic-016.jpg", "Burkitt lymphoma": "pic_img/blpic-011.jpg", "Adult T-cell leukemia/lymphoma": "pic_img/papic-019.jpg"},
+            "images": {"Classic Hodgkin lymphoma": "pic_img/papic-016.jpg", "Burkitt lymphoma": "pic_img/blpic-011.jpg", "Adult T-cell leukemia/lymphoma": "pic_img/papic-019.jpg", "Hepatocellular carcinoma": "pic_img/fig-path-34-09.jpg", "Gastric intestinal metaplasia": "pic_img/fig-path-34-16.jpg", "Kaposi sarcoma": "pic_img/fig-path-34-06.jpg"},
             "title": "Histologic Hallmarks",
             "subtitle": "Match each neoplasm to its classic histologic finding and the associated pathogen",
             "categories": ["Neoplasm", "Histologic Hallmark", "Associated Pathogen"],

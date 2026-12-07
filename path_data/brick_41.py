@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "reaction_patterns",
+            "images": {"Suppurative (purulent)": "pic_img/fig-path-41-01-b.jpg", "Lymphocytic (chronic, mononuclear)": "pic_img/fig-path-41-04.jpg", "Granulomatous": "pic_img/fig-path-41-16.jpg", "Cytopathic-cytoproliferative": "pic_img/fig-path-41-08.jpg"},
             "title": "Histologic Patterns of Reaction",
             "subtitle": "Match each reaction pattern to its key cells, an example cause and a hallmark finding",
             "categories": ["Key cells or change", "Example cause", "Hallmark finding"],
@@ -37,7 +38,7 @@ BRICK = {
         },
         {
             "slug": "granuloma_causes",
-            "images": {"Sarcoidosis": "pic_img/blpic-049.jpg", "Granulomatosis with polyangiitis": "pic_img/capic-131.jpg"},
+            "images": {"Sarcoidosis": "pic_img/blpic-049.jpg", "Granulomatosis with polyangiitis": "pic_img/capic-131.jpg", "Tuberculosis": "pic_img/fig-path-41-05.jpg", "Talc foreign body reaction": "pic_img/fig-path-41-07.jpg"},
             "title": "Causes of Granulomatous Disease",
             "subtitle": "Match each granulomatous disease to its granuloma type, key test and clinical clue",
             "categories": ["Granuloma character", "Helpful test or finding", "Clinical clue"],
@@ -71,7 +72,7 @@ BRICK = {
         },
         {
             "slug": "systemic_immune_diseases",
-            "images": {"Granulomatosis with polyangiitis": "pic_img/capic-131.jpg", "Henoch-Schonlein purpura (IgA vasculitis)": "pic_img/capic-133.jpg", "Goodpasture syndrome": "pic_img/repic-222.jpg"},
+            "images": {"Granulomatosis with polyangiitis": "pic_img/capic-131.jpg", "Henoch-Schonlein purpura (IgA vasculitis)": "pic_img/capic-133.jpg", "Goodpasture syndrome": "pic_img/repic-222.jpg", "Systemic lupus erythematosus": "pic_img/fig-path-41-09.jpg"},
             "title": "Systemic Autoimmune and Immune-mediated Diseases",
             "subtitle": "Compare SLE, Goodpasture syndrome, GPA and HSP across mechanism, marker, patient and organs",
             "categories": ["Immune mechanism", "Diagnostic marker", "Typical patient", "Classic organ findings"],
@@ -104,6 +105,7 @@ BRICK = {
         },
         {
             "slug": "stains_and_tests",
+            "images": {"Silver stain": "pic_img/fig-path-41-02.jpg", "Prussian blue stain": "pic_img/fig-path-41-11.jpg", "Immunofluorescence for IgG in skin": "pic_img/fig-path-41-10-b.jpg"},
             "title": "Special Stains and Supporting Tests",
             "subtitle": "Match each stain or test to what it highlights and the disease it supports",
             "categories": ["What it highlights", "Disease it supports"],

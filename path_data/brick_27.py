@@ -32,6 +32,7 @@ BRICK = {
         },
         {
             "slug": "spread_pathways",
+            "images": {"Breast carcinoma (upper outer quadrant)": "pic_img/fig-path-42-07.jpg", "Ovarian carcinoma": "pic_img/fig-path-42-09.jpg"},
             "title": "Match the Tumor to Its Spread Pattern",
             "subtitle": "Match each tumor to its metastatic route, why it uses that route, and its target site",
             "categories": ["Metastatic Route", "Why This Route", "Target Site / Example"],

@@ -42,6 +42,7 @@ BRICK = {
         },
         {
             "slug": "necrosis_patterns",
+            "images": {"Coagulative necrosis": "pic_img/fig-path-04-08.jpg", "Caseous necrosis": "pic_img/fig-path-41-05.jpg", "Gangrenous necrosis": "pic_img/fig-path-04-10.jpg", "Fat necrosis": "pic_img/fig-path-04-12.jpg"},
             "title": "Patterns of Necrosis",
             "subtitle": "Match each necrosis pattern to its appearance, typical cause, and classic example",
             "categories": ["Appearance", "Typical Cause / Location", "Classic Example"],

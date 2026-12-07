@@ -4,7 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "systemic_autoimmune_diseases",
-            "images": {"Granulomatosis with Polyangiitis": "pic_img/capic-131.jpg", "Henoch-Schonlein Purpura": "pic_img/capic-133.jpg", "Goodpasture Syndrome": "pic_img/repic-222.jpg"},
+            "images": {"Granulomatosis with Polyangiitis": "pic_img/capic-131.jpg", "Henoch-Schonlein Purpura": "pic_img/capic-133.jpg", "Goodpasture Syndrome": "pic_img/repic-222.jpg", "Systemic Lupus Erythematosus": "pic_img/fig-path-41-09.jpg"},
             "title": "Systemic Autoimmune Diseases",
             "subtitle": "Match each disease to its key autoantibody/target, classic presentation, and hallmark feature",
             "categories": ["Key Autoantibody / Target", "Classic Presentation", "Hallmark Feature"],
@@ -77,6 +77,7 @@ BRICK = {
         },
         {
             "slug": "autoimmune_histology",
+            "images": {"Lupus Skin": "pic_img/fig-path-41-10.jpg", "GPA Vessel": "pic_img/fig-path-41-13.jpg"},
             "title": "Signature Histology and Pathology",
             "subtitle": "Match each lesion to the tissue involved, its microscopic hallmark, and a special study clue",
             "categories": ["Tissue / Location", "Microscopic Hallmark", "Special Study Clue"],

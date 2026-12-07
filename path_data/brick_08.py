@@ -93,6 +93,7 @@ BRICK = {
         },
         {
             "slug": "repair_complications",
+            "images": {"Hypertrophic scar": "pic_img/fig-path-08-04.jpg", "Keloid": "pic_img/fig-path-08-04-b.jpg"},
             "title": "Complications of Wound Repair",
             "subtitle": "Match each repair abnormality to its underlying mechanism and classic clinical setting",
             "categories": ["Underlying Mechanism", "Classic Clinical Setting"],

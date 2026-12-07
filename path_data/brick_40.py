@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "gland_classification",
+            "images": {"Serous": "pic_img/fig-path-40-02-b.jpg", "Mucous": "pic_img/fig-path-40-02.jpg", "Mixed seromucous": "pic_img/fig-path-37-01-b.jpg"},
             "title": "Classifying Exocrine Glands",
             "subtitle": "Match each gland category to its classification axis, defining feature and example",
             "categories": ["Classification axis", "Defining feature", "Example"],
@@ -42,6 +43,7 @@ BRICK = {
         },
         {
             "slug": "exocrine_gland_products",
+            "images": {"Sebaceous gland": "pic_img/fig-path-37-01.jpg"},
             "title": "Familiar Exocrine Glands",
             "subtitle": "Match each exocrine gland to its location, secreted product and function",
             "categories": ["Location", "Secreted product", "Function"],
@@ -118,7 +120,7 @@ BRICK = {
         },
         {
             "slug": "clinical_correlations",
-            "images": {"Pemphigus vulgaris": "pic_img/msk-47-027.jpg", "Bullous pemphigoid": "pic_img/msk-47-028.jpg"},
+            "images": {"Pemphigus vulgaris": "pic_img/msk-47-027.jpg", "Bullous pemphigoid": "pic_img/msk-47-028.jpg", "Lobular carcinoma of the breast": "pic_img/fig-path-42-06.jpg"},
             "title": "Glands and Junctions in Disease",
             "subtitle": "Match each condition to the structure involved, the mechanism and a key feature",
             "categories": ["Structure involved", "Mechanism", "Key feature"],

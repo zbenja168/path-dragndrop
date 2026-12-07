@@ -61,6 +61,7 @@ BRICK = {
         },
         {
             "slug": "cellular_adaptations",
+            "images": {"Metaplasia": "pic_img/fig-path-03-21.jpg"},
             "title": "Cellular Adaptations to Stress",
             "subtitle": "Match each adaptation to its direction of change, mechanism, and classic example",
             "categories": ["Direction of Change", "Mechanism", "Classic Example"],
@@ -89,6 +90,7 @@ BRICK = {
         },
         {
             "slug": "intracellular_pigments",
+            "images": {"Carbon (Anthracosis)": "pic_img/fig-path-03-13.jpg", "Lipofuscin": "pic_img/fig-path-03-14.jpg", "Melanin": "pic_img/fig-path-03-15.jpg", "Hemosiderin": "pic_img/fig-path-41-11.jpg", "Bilirubin": "pic_img/fig-path-03-16.jpg"},
             "title": "Intracellular Pigments",
             "subtitle": "Match each pigment to its color, origin, and classic association",
             "categories": ["Color", "Origin", "Classic Association"],

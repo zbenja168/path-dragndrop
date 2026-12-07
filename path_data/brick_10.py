@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "mechanical_injuries",
+            "images": {"Laceration": "pic_img/fig-path-01-03.jpg"},
             "title": "Mechanical Injuries: Wound Patterns",
             "subtitle": "Match each mechanical injury to its mechanism, morphology, and forensic clue",
             "categories": ["Mechanism", "Key Morphologic Feature", "Forensic / Clinical Clue"],
@@ -42,6 +43,7 @@ BRICK = {
         },
         {
             "slug": "burn_depth",
+            "images": {"Second-degree (partial-thickness)": "pic_img/fig-path-01-05.jpg", "Third-degree (full-thickness)": "pic_img/fig-path-01-07.jpg"},
             "title": "Thermal Burns: Depth Classification",
             "subtitle": "Match each burn degree to the tissue involved, its appearance, and pain/healing",
             "categories": ["Tissue Depth", "Appearance", "Pain and Healing"],
@@ -70,6 +72,7 @@ BRICK = {
         },
         {
             "slug": "thermoregulatory_disorders",
+            "images": {"Frostbite": "pic_img/fig-path-01-11.jpg"},
             "title": "Systemic Heat and Cold Injury",
             "subtitle": "Match each thermoregulatory disorder to its mechanism, hallmark, and key danger",
             "categories": ["Mechanism", "Hallmark Feature", "Key Danger / Management"],

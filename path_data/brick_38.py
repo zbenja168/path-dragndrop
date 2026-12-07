@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "muscle_cell_types",
+            "images": {"Cardiac contractile cells": "pic_img/fig-path-38-03.jpg"},
             "title": "Skeletal vs Cardiac vs Smooth Muscle Cells",
             "subtitle": "Match each muscle cell type to its control, location, and distinguishing histology",
             "categories": ["Control of Contraction", "Where Found", "Distinguishing Feature"],
@@ -89,6 +90,7 @@ BRICK = {
         },
         {
             "slug": "glial_cells",
+            "images": {"Astrocytes": "pic_img/fig-path-38-11.jpg", "Ependymal cells": "pic_img/fig-path-38-12.jpg", "Schwann cells": "pic_img/fig-path-37-06.jpg"},
             "title": "Glial Cells of the CNS and PNS",
             "subtitle": "Match each glial cell to its location, main function, and identifying feature",
             "categories": ["Location", "Main Function", "Identifying Feature"],

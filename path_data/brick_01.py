@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "mechanical_injuries",
+            "images": {"Laceration": "pic_img/fig-path-01-03.jpg"},
             "title": "Mechanical Trauma: Blunt and Sharp Injuries",
             "subtitle": "Match each injury to its causative mechanism, distinguishing feature, and typical example",
             "categories": ["Causative Mechanism", "Distinguishing Feature", "Typical Example"],
@@ -42,6 +43,7 @@ BRICK = {
         },
         {
             "slug": "burn_depth",
+            "images": {"Superficial partial-thickness": "pic_img/fig-path-01-05.jpg", "Deep partial-thickness": "pic_img/fig-path-01-06.jpg", "Full-thickness (third-degree)": "pic_img/fig-path-01-07.jpg"},
             "title": "Burn Depth Classification",
             "subtitle": "Match each burn depth to the tissue involved, its appearance, and its sensation/blanching",
             "categories": ["Tissue Involved", "Appearance", "Sensation and Blanching"],
@@ -70,6 +72,7 @@ BRICK = {
         },
         {
             "slug": "temperature_illness",
+            "images": {"Frostbite": "pic_img/fig-path-01-11.jpg"},
             "title": "Temperature-Related Illness",
             "subtitle": "Match each heat- or cold-related condition to its body-temperature state, mechanism, and hallmark finding",
             "categories": ["Body-Temperature State", "Underlying Mechanism", "Hallmark Finding"],

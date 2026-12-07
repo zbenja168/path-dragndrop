@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "tumor_predisposition_syndromes",
+            "images": {"Familial adenomatous polyposis": "pic_img/fig-path-29-04.jpg", "Neurofibromatosis type 1": "pic_img/fig-path-29-05.jpg"},
             "title": "Tumor Predisposition Syndromes",
             "subtitle": "Match each hereditary cancer syndrome to its mutated gene, disrupted pathway, and hallmark clinical feature",
             "categories": ["Mutated Gene", "Pathway / Mechanism Disrupted", "Hallmark Clinical Feature"],

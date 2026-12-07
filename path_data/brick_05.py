@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "specimen_procedures",
+            "images": {"Punch biopsy": "pic_img/fig-path-05-02.jpg"},
             "title": "Tissue Procurement Procedures",
             "subtitle": "Match each surgical procedure to its definition, diagnostic role, and key example",
             "categories": ["Definition", "Diagnostic Role", "Example / Feature"],
@@ -65,7 +66,7 @@ BRICK = {
         },
         {
             "slug": "stains_and_tissue_tests",
-            "images": {"Masson trichrome": "pic_img/papic-165.jpg"},
+            "images": {"Masson trichrome": "pic_img/papic-165.jpg", "GMS (methenamine silver)": "pic_img/fig-path-05-08.jpg", "Immunohistochemistry": "pic_img/fig-path-05-09.jpg"},
             "title": "Stains and Tissue Tests",
             "subtitle": "Match each stain or test to its target, its color result, and its clinical use",
             "categories": ["Target", "Color / Result", "Clinical Use"],

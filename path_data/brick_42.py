@@ -32,6 +32,7 @@ BRICK = {
         },
         {
             "slug": "routes_of_spread",
+            "images": {"Breast carcinoma (upper outer quadrant)": "pic_img/fig-path-42-07.jpg", "Ovarian carcinoma": "pic_img/fig-path-42-09.jpg"},
             "title": "Routes of Spread: Tumor to Destination",
             "subtitle": "Match each tumor to its route of spread, typical destination, and the reason for that destination",
             "categories": ["Route of Spread", "Typical Destination", "Why There"],

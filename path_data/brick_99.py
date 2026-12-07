@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "cell_injury_and_death_mechanisms",
+            "images": {"Reversible Cell Injury (Brick 3)": "pic_img/fig-path-03-03.jpg", "Thermal Burn Injury (Brick 10)": "pic_img/fig-path-01-07.jpg"},
             "title": "Cell Injury and Death Mechanisms Across Bricks",
             "subtitle": "Match each injury to its underlying mechanism, reversibility and outcome, and classic clue.",
             "categories": ["Mechanism of Injury", "Reversibility and Outcome", "Classic Clue"],
@@ -42,6 +43,7 @@ BRICK = {
         },
         {
             "slug": "acute_vs_chronic_inflammation",
+            "images": {"Granulomatous Inflammation (Brick 17)": "pic_img/fig-path-41-16.jpg"},
             "title": "Acute vs Chronic Inflammation and Repair",
             "subtitle": "Match each inflammatory process to its dominant cell or mediator, trigger or setting, and tissue outcome.",
             "categories": ["Dominant Cell or Mediator", "Trigger or Setting", "Tissue Outcome"],
@@ -80,7 +82,7 @@ BRICK = {
         },
         {
             "slug": "thrombosis_embolism_shock",
-            "images": {"Deep Vein Thrombosis (Brick 13)": "pic_img/repic-472.jpg"},
+            "images": {"Deep Vein Thrombosis (Brick 13)": "pic_img/repic-472.jpg", "Coagulative Necrosis / Infarction (Brick 4)": "pic_img/fig-path-04-08.jpg"},
             "title": "Thrombosis, Embolism, and Shock Across Bricks",
             "subtitle": "Match each hemodynamic disorder to its underlying mechanism, key risk or trigger, and distinguishing feature.",
             "categories": ["Underlying Mechanism", "Key Risk or Trigger", "Distinguishing Feature"],
@@ -157,7 +159,7 @@ BRICK = {
         },
         {
             "slug": "chronic_infections_across_bricks",
-            "images": {"Helicobacter pylori (Brick 34)": "pic_img/gipic-045.jpg", "Lyme Disease (Brick 21)": "pic_img/msk-55-035.jpg"},
+            "images": {"Helicobacter pylori (Brick 34)": "pic_img/gipic-045.jpg", "Lyme Disease (Brick 21)": "pic_img/msk-55-035.jpg", "Tuberculosis (Brick 20)": "pic_img/fig-path-41-05.jpg"},
             "title": "Chronic Infections Across Bricks",
             "subtitle": "Match each persistent infection to its causative organism, natural history, and key complication or clue.",
             "categories": ["Causative Organism", "Natural History", "Key Complication or Clue"],

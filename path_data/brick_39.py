@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "single_layer_epithelia",
+            "images": {"Simple squamous": "pic_img/fig-path-37-02.jpg", "Simple cuboidal": "pic_img/fig-path-37-02-b.jpg", "Simple columnar": "pic_img/fig-path-37-02-c.jpg", "Pseudostratified columnar": "pic_img/fig-path-37-02-d.jpg"},
             "title": "One-Cell-Layer Epithelia",
             "subtitle": "Match each single-layer epithelium to its microscopic clue and typical locations",
             "categories": ["Microscopic clue", "Typical locations"],
@@ -28,6 +29,7 @@ BRICK = {
         },
         {
             "slug": "multilayer_epithelia",
+            "images": {"Stratified squamous": "pic_img/fig-path-37-02-e.jpg", "Stratified cuboidal": "pic_img/fig-path-37-02-f.jpg", "Stratified columnar": "pic_img/fig-path-37-02-g.jpg", "Transitional (urothelium)": "pic_img/fig-path-37-02-h.jpg"},
             "title": "Multilayered Epithelia",
             "subtitle": "Match each stratified epithelium to its surface cells and typical locations",
             "categories": ["Surface cell appearance", "Typical locations"],

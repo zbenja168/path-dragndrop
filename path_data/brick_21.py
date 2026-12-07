@@ -38,7 +38,7 @@ BRICK = {
         },
         {
             "slug": "aids_secondary_neoplasms",
-            "images": {"Classic Hodgkin lymphoma (subset)": "pic_img/papic-016.jpg"},
+            "images": {"Classic Hodgkin lymphoma (subset)": "pic_img/papic-016.jpg", "Kaposi sarcoma": "pic_img/fig-path-34-06.jpg", "Primary effusion lymphoma": "pic_img/fig-path-34-07.jpg"},
             "title": "AIDS-Associated Neoplasms",
             "subtitle": "Match each secondary neoplasm to its associated virus and defining feature",
             "categories": ["Associated Virus", "Cell Origin", "Key Feature"],

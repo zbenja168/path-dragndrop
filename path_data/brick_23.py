@@ -4,6 +4,7 @@ BRICK = {
     "games": [
         {
             "slug": "rejection_types",
+            "images": {"Hyperacute Rejection": "pic_img/fig-path-23-01.jpg", "Chronic Rejection": "pic_img/fig-path-23-04.jpg"},
             "title": "Types of Transplant Rejection",
             "subtitle": "Match each process to its onset timing, immune mechanism, and distinctive feature",
             "categories": ["Onset Timing", "Immune Mechanism", "Distinctive Feature"],
@@ -60,6 +61,7 @@ BRICK = {
         },
         {
             "slug": "rejection_histopathology",
+            "images": {"Hyperacute Rejection": "pic_img/fig-path-23-01.jpg", "Acute Cellular Rejection": "pic_img/fig-path-23-02.jpg", "Rejection Vasculitis": "pic_img/fig-path-23-02-b.jpg", "Acute Antibody-Mediated Rejection": "pic_img/fig-path-23-03.jpg", "Chronic Rejection": "pic_img/fig-path-23-04.jpg"},
             "title": "Histopathology of Rejection",
             "subtitle": "Match each rejection setting to its characteristic histology and the structure involved",
             "categories": ["Rejection Setting", "Characteristic Histology", "Structure Involved"],
